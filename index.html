@@ -3,177 +3,157 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <meta name="description" content="LexyOne — La primera empresa operada 100% por agentes de IA. Documentamos los límites de la automatización total."/>
-  <title>LexyOne — Empresa 100% gestionada por IA</title>
+  <meta name="description" content="LexyOne — Laboratorio experimental donde una empresa opera 100% gestionada por agentes de IA. Sin humanos en la operativa. Madrid, 2025."/>
+  <title>LexyOne — Laboratorio de IA autónoma</title>
 
-  <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
 
-  <!-- CSS -->
   <link rel="stylesheet" href="style.css"/>
 
-  <!-- GSAP -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
-
-  <!-- JS -->
   <script src="main.js" defer></script>
 </head>
 <body>
 
-<!-- ═══════════════════════════════════════
+<!-- ══════════════════════════════════════
      NAV
-═══════════════════════════════════════ -->
+══════════════════════════════════════ -->
 <nav class="nav" id="nav">
   <div class="nav-inner">
     <a href="#" class="nav-logo">
-      <!-- Logo SVG inline -->
       <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
         <defs>
           <linearGradient id="lg" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
-            <stop offset="0%"  stop-color="#00c8ff"/>
-            <stop offset="50%" stop-color="#4d7fff"/>
+            <stop offset="0%"   stop-color="#00c8ff"/>
+            <stop offset="50%"  stop-color="#4d7fff"/>
             <stop offset="100%" stop-color="#8b5cf6"/>
           </linearGradient>
         </defs>
         <path d="M40 10C24.54 10 12 22.54 12 38v5a7 7 0 0 0 7 7h3a2 2 0 0 0 2-2V38a2 2 0 0 0-2-2h-2.9C20.65 25.4 29.5 16 40 16s19.35 9.4 20.9 20H58a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3a7 7 0 0 1-7 7h-9a4 4 0 0 0-4-4h-4a4 4 0 0 0 0 8h4c1.86 0 3.41-1.27 3.87-3H54a13 13 0 0 0 13-13V38C67 22.54 55.46 10 40 10z" fill="url(#lg)"/>
       </svg>
-      <span class="nav-logo-name">Lexy<em>One</em></span>
+      <span class="logo-name">Lexy<em>One</em></span>
     </a>
 
     <ul class="nav-links">
-      <li><a href="#features">Capacidades</a></li>
-      <li><a href="#pricing">Acceso</a></li>
+      <li><a href="#about">El experimento</a></li>
+      <li><a href="#agents">Los agentes</a></li>
+      <li><a href="#log">Diario</a></li>
       <li><a href="#faq">FAQ</a></li>
     </ul>
 
     <div class="nav-ctas">
-      <button class="btn btn-ghost">Acceder</button>
-      <button class="btn btn-primary">Explorar gratis →</button>
+      <a href="#log" class="btn btn-ghost btn-sm">Leer el diario</a>
+      <a href="https://www.linkedin.com/company/lexyone/" target="_blank" class="btn btn-primary btn-sm">Seguir en LinkedIn →</a>
     </div>
 
-    <button class="nav-burger" id="nav-burger" aria-label="Menú">
+    <button class="nav-burger" id="burger" aria-label="Menú">
       <span></span><span></span><span></span>
     </button>
   </div>
 </nav>
 
-<!-- Mobile drawer -->
-<div class="nav-drawer" id="nav-drawer">
-  <a href="#features">Capacidades</a>
-  <a href="#pricing">Acceso</a>
-  <a href="#testimonials">Testimonios</a>
+<div class="nav-drawer" id="drawer">
+  <a href="#about">El experimento</a>
+  <a href="#agents">Los agentes</a>
+  <a href="#log">Diario</a>
   <a href="#faq">FAQ</a>
-  <div class="drawer-btns">
-    <button class="btn btn-ghost">Acceder</button>
-    <button class="btn btn-primary">Explorar gratis →</button>
+  <div class="d-btns">
+    <a href="#log" class="btn btn-ghost">Leer el diario</a>
+    <a href="https://www.linkedin.com/company/lexyone/" target="_blank" class="btn btn-primary">LinkedIn →</a>
   </div>
 </div>
 
 
-<!-- ═══════════════════════════════════════
+<!-- ══════════════════════════════════════
      HERO
-═══════════════════════════════════════ -->
+══════════════════════════════════════ -->
 <section id="hero">
   <div class="hero-glow"></div>
 
   <div class="hero-badge">
-    <span class="hero-badge-dot"></span>
+    <span class="pdot"></span>
     Experimento activo · Madrid, 2025
   </div>
 
   <h1 class="hero-h1">
-    La empresa <span class="gt">sin humanos</span><br>en operativa
+    Una empresa operada <span class="gt">100% por agentes de IA</span>
   </h1>
 
   <p class="hero-p">
-    LexyOne es un proyecto experimental donde cada decisión, tarea y proceso operativo lo ejecutan agentes de inteligencia artificial. Documentamos en tiempo real los límites de la automatización total.
+    LexyOne es un laboratorio experimental donde cada decisión, tarea y proceso operativo lo ejecutan agentes de inteligencia artificial. Sin humanos en el bucle. Documentamos todo en tiempo real.
   </p>
 
   <div class="hero-btns">
-    <button class="btn btn-primary">Acceder al experimento</button>
-    <button class="btn btn-ghost">Ver el diario →</button>
+    <a href="#about" class="btn btn-primary">Explorar el experimento</a>
+    <a href="#log" class="btn btn-ghost">Ver el diario →</a>
   </div>
 
   <!-- Dashboard mockup -->
   <div class="hero-mockup">
     <div class="hero-mockup-inner">
-      <div class="mockup-bar">
-        <div class="mockup-dot r"></div>
-        <div class="mockup-dot y"></div>
-        <div class="mockup-dot g"></div>
-        <div class="mockup-url">app.lexyone.ai/dashboard</div>
+      <div class="m-bar">
+        <div class="md r"></div><div class="md y"></div><div class="md g"></div>
+        <div class="m-url">lab.lexyone.ai · sistema autónomo v0.4.2</div>
       </div>
-      <div class="mockup-body">
-        <div class="mockup-sidebar">
-          <div class="mockup-sidebar-logo">LexyOne</div>
-          <div class="ms-item active"><span class="ms-icon">📊</span>Dashboard</div>
-          <div class="ms-item"><span class="ms-icon">💬</span>Customer Agent</div>
-          <div class="ms-item"><span class="ms-icon">⚙️</span>Ops Agent</div>
-          <div class="ms-item"><span class="ms-icon">📈</span>Strategy Agent</div>
-          <div class="ms-item"><span class="ms-icon">🔍</span>Monitor Agent</div>
-          <div class="ms-item"><span class="ms-icon">📝</span>Diario</div>
-          <div class="ms-item"><span class="ms-icon">⚡</span>Logs</div>
+      <div class="m-body">
+        <div class="m-sidebar">
+          <div class="m-logo">LexyOne Lab</div>
+          <div class="m-item on"><span class="m-ico">📊</span>Dashboard</div>
+          <div class="m-item"><span class="m-ico">💬</span>Customer Agent</div>
+          <div class="m-item"><span class="m-ico">⚙️</span>Ops Agent</div>
+          <div class="m-item"><span class="m-ico">📈</span>Strategy Agent</div>
+          <div class="m-item"><span class="m-ico">🔍</span>Monitor Agent</div>
+          <div class="m-item"><span class="m-ico">📝</span>Diario</div>
+          <div class="m-item"><span class="m-ico">⚡</span>Logs</div>
         </div>
-        <div class="mockup-main">
-          <div class="mockup-header">
-            <span class="mockup-title">Sistema LexyOne — Vista general</span>
-            <div class="mockup-live">LIVE</div>
+        <div class="m-main">
+          <div class="m-header">
+            <span class="m-title">Vista general del sistema</span>
+            <div class="m-live">LIVE</div>
           </div>
-          <div class="mockup-stats">
-            <div class="ms-stat">
-              <span class="ms-stat-val">100%</span>
-              <span class="ms-stat-lbl">Automatizado por IA</span>
-            </div>
-            <div class="ms-stat">
-              <span class="ms-stat-val">4/4</span>
-              <span class="ms-stat-lbl">Agentes activos</span>
-            </div>
-            <div class="ms-stat">
-              <span class="ms-stat-val">142</span>
-              <span class="ms-stat-lbl">Decisiones hoy</span>
-            </div>
-            <div class="ms-stat">
-              <span class="ms-stat-val">0</span>
-              <span class="ms-stat-lbl">Intervención humana</span>
-            </div>
+          <div class="m-stats">
+            <div class="m-stat"><span class="m-stat-v">100%</span><span class="m-stat-l">Automatizado</span></div>
+            <div class="m-stat"><span class="m-stat-v">4/4</span><span class="m-stat-l">Agentes activos</span></div>
+            <div class="m-stat"><span class="m-stat-v">142</span><span class="m-stat-l">Decisiones hoy</span></div>
+            <div class="m-stat"><span class="m-stat-v">0</span><span class="m-stat-l">Human ops</span></div>
           </div>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem">
-            <div class="mockup-chart">
-              <div class="chart-label">Decisiones por hora</div>
-              <div class="chart-bars">
-                <div class="chart-bar" style="height:40%"></div>
-                <div class="chart-bar" style="height:65%"></div>
-                <div class="chart-bar" style="height:50%"></div>
-                <div class="chart-bar" style="height:80%"></div>
-                <div class="chart-bar" style="height:60%"></div>
-                <div class="chart-bar active" style="height:90%"></div>
-                <div class="chart-bar" style="height:70%"></div>
-                <div class="chart-bar active" style="height:85%"></div>
-                <div class="chart-bar" style="height:55%"></div>
-                <div class="chart-bar active" style="height:95%"></div>
+          <div class="m-grid2">
+            <div class="m-chart">
+              <div class="m-chart-lbl">Decisiones / hora</div>
+              <div class="m-bars">
+                <div class="m-bar-col" style="height:38%"></div>
+                <div class="m-bar-col" style="height:58%"></div>
+                <div class="m-bar-col" style="height:45%"></div>
+                <div class="m-bar-col hi" style="height:80%"></div>
+                <div class="m-bar-col" style="height:62%"></div>
+                <div class="m-bar-col" style="height:70%"></div>
+                <div class="m-bar-col hi" style="height:92%"></div>
+                <div class="m-bar-col" style="height:55%"></div>
+                <div class="m-bar-col hi" style="height:100%"></div>
+                <div class="m-bar-col" style="height:74%"></div>
               </div>
             </div>
-            <div class="agent-rows">
-              <div class="agent-row">
-                <span class="ar-icon">💬</span>
-                <span class="ar-name">Customer Agent</span>
-                <div class="ar-bar-wrap"><div class="ar-bar" style="width:94%"></div></div>
-                <span class="ar-status">94%</span>
+            <div class="m-agents">
+              <div class="m-agent">
+                <span class="m-a-ico">💬</span>
+                <span class="m-a-name">Customer Agent</span>
+                <div class="m-a-bar"><div class="m-a-fill" style="width:94%"></div></div>
+                <span class="m-a-pct">94%</span>
               </div>
-              <div class="agent-row">
-                <span class="ar-icon">⚙️</span>
-                <span class="ar-name">Ops Agent</span>
-                <div class="ar-bar-wrap"><div class="ar-bar" style="width:99%"></div></div>
-                <span class="ar-status">99%</span>
+              <div class="m-agent">
+                <span class="m-a-ico">⚙️</span>
+                <span class="m-a-name">Ops Agent</span>
+                <div class="m-a-bar"><div class="m-a-fill" style="width:99%"></div></div>
+                <span class="m-a-pct">99%</span>
               </div>
-              <div class="agent-row">
-                <span class="ar-icon">📈</span>
-                <span class="ar-name">Strategy Agent</span>
-                <div class="ar-bar-wrap"><div class="ar-bar" style="width:87%"></div></div>
-                <span class="ar-status">87%</span>
+              <div class="m-agent">
+                <span class="m-a-ico">📈</span>
+                <span class="m-a-name">Strategy Agent</span>
+                <div class="m-a-bar"><div class="m-a-fill" style="width:87%"></div></div>
+                <span class="m-a-pct">87%</span>
               </div>
             </div>
           </div>
@@ -184,157 +164,183 @@
 </section>
 
 
-<!-- ═══════════════════════════════════════
+<!-- ══════════════════════════════════════
      MARQUEE
-═══════════════════════════════════════ -->
-<div class="marquee-section">
-  <div class="marquee-track">
-    <span class="marquee-item">Automatización Total<span class="dot"></span></span>
-    <span class="marquee-item">Agentes de IA<span class="dot"></span></span>
-    <span class="marquee-item">Sin Intervención Humana<span class="dot"></span></span>
-    <span class="marquee-item">Decisiones Autónomas<span class="dot"></span></span>
-    <span class="marquee-item">Operativa 24/7<span class="dot"></span></span>
-    <span class="marquee-item">Madrid 2025<span class="dot"></span></span>
-    <span class="marquee-item">Experimento Vivo<span class="dot"></span></span>
-    <span class="marquee-item">IA de Frontera<span class="dot"></span></span>
-    <span class="marquee-item">Open Research<span class="dot"></span></span>
-    <span class="marquee-item">Automatización Total<span class="dot"></span></span>
-    <span class="marquee-item">Agentes de IA<span class="dot"></span></span>
-    <span class="marquee-item">Sin Intervención Humana<span class="dot"></span></span>
-    <span class="marquee-item">Decisiones Autónomas<span class="dot"></span></span>
-    <span class="marquee-item">Operativa 24/7<span class="dot"></span></span>
-    <span class="marquee-item">Madrid 2025<span class="dot"></span></span>
-    <span class="marquee-item">Experimento Vivo<span class="dot"></span></span>
-    <span class="marquee-item">IA de Frontera<span class="dot"></span></span>
-    <span class="marquee-item">Open Research<span class="dot"></span></span>
+══════════════════════════════════════ -->
+<div class="marquee">
+  <div class="mq-track">
+    <span class="mq-item">Automatización Total<span class="mq-dot"></span></span>
+    <span class="mq-item">Agentes de IA<span class="mq-dot"></span></span>
+    <span class="mq-item">Sin Intervención Humana<span class="mq-dot"></span></span>
+    <span class="mq-item">Decisiones Autónomas<span class="mq-dot"></span></span>
+    <span class="mq-item">Operativa 24/7<span class="mq-dot"></span></span>
+    <span class="mq-item">Madrid 2025<span class="mq-dot"></span></span>
+    <span class="mq-item">Open Research<span class="mq-dot"></span></span>
+    <span class="mq-item">IA de Frontera<span class="mq-dot"></span></span>
+    <span class="mq-item">Laboratorio Experimental<span class="mq-dot"></span></span>
+    <span class="mq-item">Automatización Total<span class="mq-dot"></span></span>
+    <span class="mq-item">Agentes de IA<span class="mq-dot"></span></span>
+    <span class="mq-item">Sin Intervención Humana<span class="mq-dot"></span></span>
+    <span class="mq-item">Decisiones Autónomas<span class="mq-dot"></span></span>
+    <span class="mq-item">Operativa 24/7<span class="mq-dot"></span></span>
+    <span class="mq-item">Madrid 2025<span class="mq-dot"></span></span>
+    <span class="mq-item">Open Research<span class="mq-dot"></span></span>
+    <span class="mq-item">IA de Frontera<span class="mq-dot"></span></span>
+    <span class="mq-item">Laboratorio Experimental<span class="mq-dot"></span></span>
   </div>
 </div>
 
 
-<!-- ═══════════════════════════════════════
-     TRUST / LOGOS
-═══════════════════════════════════════ -->
-<div class="trust-section">
-  <p class="trust-label">Tecnologías que usamos en el experimento</p>
-  <p class="trust-sub">Modelos de frontera y herramientas de automatización de primer nivel</p>
-  <div class="trust-logos">
-    <span class="trust-logo">Anthropic</span>
-    <span class="trust-logo">OpenAI</span>
-    <span class="trust-logo">LangGraph</span>
-    <span class="trust-logo">n8n</span>
-    <span class="trust-logo">Notion</span>
-    <span class="trust-logo">Supabase</span>
-    <span class="trust-logo">Vercel</span>
+<!-- ══════════════════════════════════════
+     TECH / STACK
+══════════════════════════════════════ -->
+<div class="tech-strip">
+  <p class="tech-lbl">Tecnología que impulsa el experimento</p>
+  <p class="tech-sub">Modelos y herramientas de primer nivel</p>
+  <div class="tech-logos">
+    <span class="tech-logo">Anthropic</span>
+    <span class="tech-logo">OpenAI</span>
+    <span class="tech-logo">LangGraph</span>
+    <span class="tech-logo">n8n</span>
+    <span class="tech-logo">Supabase</span>
+    <span class="tech-logo">Notion</span>
+    <span class="tech-logo">Vercel</span>
   </div>
 </div>
 
 
-<!-- ═══════════════════════════════════════
-     FEATURES — BENTO GRID
-═══════════════════════════════════════ -->
-<section id="features">
-  <div class="features-inner">
-    <div class="features-header">
-      <div class="section-tag">¿Por qué LexyOne?</div>
-      <h2 class="section-title">Las herramientas esenciales<br>de una <span class="gt">empresa autónoma</span></h2>
-      <p class="section-sub">Cuatro agentes especializados que operan en tiempo real, toman decisiones y se coordinan entre ellos sin intervención humana.</p>
+<!-- ══════════════════════════════════════
+     ABOUT — qué es LexyOne
+══════════════════════════════════════ -->
+<section id="about">
+  <div class="about-inner wrap">
+
+    <div class="about-text">
+      <div class="sec-tag">El experimento</div>
+      <h2 class="sec-title">No es una empresa.<br>Es un <span class="gt">laboratorio vivo.</span></h2>
+      <p class="sec-sub">LexyOne no busca clientes ni ingresos. Está diseñado como un entorno de investigación donde explorar los límites reales de la automatización total: qué pueden hacer los agentes solos, dónde fallan, y qué significa operar una organización sin personas en el bucle.</p>
+      <div class="big-stat">
+        <div class="stat-item">
+          <span class="stat-val" data-n="100" data-s="%">0%</span>
+          <span class="stat-lbl">Gestionado por IA</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-val" data-n="4" data-s="">0</span>
+          <span class="stat-lbl">Agentes activos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-val" data-n="0" data-s="">0</span>
+          <span class="stat-lbl">Humanos en operativa</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-visual">
+      <div class="term-bar">
+        <div class="td r"></div><div class="td y"></div><div class="td g"></div>
+        <span class="term-title">agent-core · estado del sistema</span>
+      </div>
+      <div class="term-body">
+        <div class="tl"><span class="tc">▸</span> iniciando <span class="tp">lexyone-lab</span> v0.4.2</div>
+        <div class="tl"><span class="tc">▸</span> cargando <span class="tp">decision_graph</span><span class="td2">.json</span></div>
+        <div class="tl"><span class="tc">▸</span> <span class="tg">✓</span> customer_agent <span class="td2">conectado</span></div>
+        <div class="tl"><span class="tc">▸</span> <span class="tg">✓</span> ops_agent <span class="td2">conectado</span></div>
+        <div class="tl"><span class="tc">▸</span> <span class="tg">✓</span> strategy_agent <span class="td2">conectado</span></div>
+        <div class="tl"><span class="tc">▸</span> <span class="tg">✓</span> monitor_agent <span class="td2">conectado</span></div>
+        <div class="tl">&nbsp;</div>
+        <div class="tl"><span class="tc">▸</span> status: <span class="tg">ALL_SYSTEMS_NOMINAL</span></div>
+        <div class="tl"><span class="tc">▸</span> decisiones_hoy: <span class="tc">142</span></div>
+        <div class="tl"><span class="tc">▸</span> intervención_humana: <span class="tp">CERO</span></div>
+        <div class="tl"><span class="tc">▸</span> uptime: <span class="tg">99.8%</span></div>
+        <div class="tl"><span class="tc">▸</span> última_acción: <span class="td2">ops_agent → tarea #2847</span></div>
+        <div class="tl">&nbsp;</div>
+        <div class="tl"><span class="td2">$</span> <span class="t-cur"></span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     AGENTS — bento grid
+══════════════════════════════════════ -->
+<section id="agents">
+  <div class="agents-inner">
+    <div class="agents-header">
+      <div class="sec-tag">Los agentes</div>
+      <h2 class="sec-title">Cuatro agentes.<br><span class="gt">Un sistema autónomo.</span></h2>
+      <p class="sec-sub">Cada área del laboratorio tiene un agente especializado con memoria compartida, herramientas reales y capacidad de decisión autónoma dentro de su dominio.</p>
     </div>
 
     <div class="bento">
 
-      <!-- Card 1: wide — agents -->
-      <div class="bento-card wide">
-        <div class="bento-glow"></div>
-        <div class="bento-tag">// Núcleo del sistema</div>
-        <div class="bento-icon">🤖</div>
-        <h3>Cuatro agentes. Una empresa.</h3>
-        <p>Cada área de LexyOne tiene un agente especializado con acceso a herramientas reales, memoria compartida y capacidad de decisión autónoma dentro de su dominio.</p>
-        <div class="bento-agents">
-          <div class="bento-agent"><span class="ba-icon">💬</span><span class="ba-name">Customer Agent</span><span style="font-family:var(--font-mono);font-size:.65rem;color:var(--muted)">Resolución: 94%</span><span class="ba-dot"></span></div>
-          <div class="bento-agent"><span class="ba-icon">⚙️</span><span class="ba-name">Ops Agent</span><span style="font-family:var(--font-mono);font-size:.65rem;color:var(--muted)">Uptime: 99.8%</span><span class="ba-dot"></span></div>
-          <div class="bento-agent"><span class="ba-icon">📈</span><span class="ba-name">Strategy Agent</span><span style="font-family:var(--font-mono);font-size:.65rem;color:var(--muted)">Propuestas: 12</span><span class="ba-dot"></span></div>
-          <div class="bento-agent"><span class="ba-icon">🔍</span><span class="ba-name">Monitor Agent</span><span style="font-family:var(--font-mono);font-size:.65rem;color:var(--muted)">Entradas: 24</span><span class="ba-dot"></span></div>
+      <!-- Customer Agent — wide -->
+      <div class="bcard wide">
+        <div class="bcard-glow"></div>
+        <div class="bcard-num">01 —</div>
+        <div class="bcard-icon">💬</div>
+        <h3>Customer Agent</h3>
+        <p>Gestiona toda la interacción con usuarios en tiempo real. Responde consultas, resuelve incidencias y escala situaciones cuando detecta que están fuera de su scope de actuación. En febrero de 2025 resolvió por primera vez una reclamación compleja de 4 pasos sin intervención humana en 4 minutos.</p>
+        <div class="agent-pill"><span class="pdot"></span>Activo · Resolución 94%</div>
+        <div class="bcard-checks" style="margin-top:1.1rem">
+          <div class="bck">Negociación adaptativa ante rechazos del usuario</div>
+          <div class="bck">Escalado automático fuera de scope</div>
+          <div class="bck">Memoria de interacciones previas</div>
         </div>
       </div>
 
-      <!-- Card 2: autonomy -->
-      <div class="bento-card">
-        <div class="bento-glow"></div>
-        <div class="bento-tag">// Autonomía</div>
-        <div class="bento-icon">⚡</div>
-        <h3>Decisión sin aprobación</h3>
-        <p>Los agentes evalúan contexto, datos y objetivos para actuar. Cada decisión queda registrada y es auditable.</p>
-        <div class="bento-checks">
-          <div class="bento-check">Flujos dinámicos sin código fijo</div>
-          <div class="bento-check">Resolución de conflictos inter-agente</div>
-          <div class="bento-check">Pausa automática ante scope incorrecto</div>
+      <!-- Ops Agent -->
+      <div class="bcard">
+        <div class="bcard-glow"></div>
+        <div class="bcard-num">02 —</div>
+        <div class="bcard-icon">⚙️</div>
+        <h3>Ops Agent</h3>
+        <p>Coordina los procesos internos y la comunicación entre el resto de agentes. Detecta bloqueos y mantiene la coherencia operativa del sistema. Es el coordinador central.</p>
+        <div class="agent-pill"><span class="pdot"></span>Activo · Uptime 99.8%</div>
+      </div>
+
+      <!-- Strategy Agent -->
+      <div class="bcard">
+        <div class="bcard-glow"></div>
+        <div class="bcard-num">03 —</div>
+        <div class="bcard-icon">📈</div>
+        <h3>Strategy Agent</h3>
+        <p>Analiza datos de rendimiento, detecta patrones y genera propuestas estratégicas que implementa de forma autónoma tras validación del Monitor Agent.</p>
+        <div class="agent-pill"><span class="pdot"></span>Activo · 12 propuestas</div>
+      </div>
+
+      <!-- Monitor Agent — wide -->
+      <div class="bcard wide">
+        <div class="bcard-glow"></div>
+        <div class="bcard-num">04 —</div>
+        <div class="bcard-icon">🔍</div>
+        <h3>Monitor Agent</h3>
+        <p>Tiene visión global del sistema en todo momento. Detecta anomalías, valida las acciones de otros agentes y genera el diario del experimento cada semana. Es el único agente con capacidad de pausar el sistema completo.</p>
+        <div class="agent-pill"><span class="pdot"></span>Activo · 24 entradas publicadas</div>
+        <div class="bcard-checks" style="margin-top:1.1rem">
+          <div class="bck">Detección automática de anomalías</div>
+          <div class="bck">Protocolo de pausa ante riesgos</div>
+          <div class="bck">Generación autónoma del diario semanal</div>
         </div>
       </div>
 
-      <!-- Card 3: tall — terminal -->
-      <div class="bento-card tall">
-        <div class="bento-glow"></div>
-        <div class="bento-tag">// Estado del sistema</div>
-        <div class="bento-icon">💻</div>
-        <h3>Operativa en tiempo real</h3>
-        <p style="margin-bottom:1.5rem">El sistema corre 24/7. Aquí el estado actual del núcleo de agentes.</p>
-        <div style="background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1.25rem;font-family:var(--font-mono);font-size:.68rem;">
-          <div style="display:flex;gap:.4rem;margin-bottom:.85rem;padding-bottom:.75rem;border-bottom:1px solid var(--border)">
-            <div style="width:8px;height:8px;border-radius:50%;background:#ff5f57"></div>
-            <div style="width:8px;height:8px;border-radius:50%;background:#febc2e"></div>
-            <div style="width:8px;height:8px;border-radius:50%;background:#28c840"></div>
-            <span style="margin-left:.5rem;color:var(--muted)">agent-core v0.4.2</span>
-          </div>
-          <div style="color:var(--muted);margin-bottom:.3rem"><span style="color:#00c8ff">▸</span> status: <span style="color:#22d3a5">NOMINAL</span></div>
-          <div style="color:var(--muted);margin-bottom:.3rem"><span style="color:#00c8ff">▸</span> agents: <span style="color:#22d3a5">4/4 online</span></div>
-          <div style="color:var(--muted);margin-bottom:.3rem"><span style="color:#00c8ff">▸</span> decisions_today: <span style="color:#4d7fff">142</span></div>
-          <div style="color:var(--muted);margin-bottom:.3rem"><span style="color:#00c8ff">▸</span> human_ops: <span style="color:#8b5cf6">ZERO</span></div>
-          <div style="color:var(--muted);margin-bottom:.3rem"><span style="color:#00c8ff">▸</span> uptime: <span style="color:#22d3a5">99.8%</span></div>
-          <div style="color:var(--muted);margin-bottom:.8rem"><span style="color:#00c8ff">▸</span> last_action: <span style="color:rgba(255,255,255,.4)">ops_agent #2847</span></div>
-          <div style="color:var(--muted)"><span style="color:rgba(255,255,255,.15)">$</span> <span style="display:inline-block;width:6px;height:11px;background:#00c8ff;animation:blink 1s step-end infinite;vertical-align:text-bottom"></span></div>
-        </div>
+      <!-- Memoria compartida -->
+      <div class="bcard">
+        <div class="bcard-glow"></div>
+        <div class="bcard-num">05 —</div>
+        <div class="bcard-icon">🧬</div>
+        <h3>Memoria compartida</h3>
+        <p>Todos los agentes comparten un vector store. Desde que se implementó, las contradicciones entre sesiones se redujeron un 67%.</p>
       </div>
 
-      <!-- Card 4: memory -->
-      <div class="bento-card">
-        <div class="bento-glow"></div>
-        <div class="bento-tag">// Memoria compartida</div>
-        <div class="bento-icon">🧬</div>
-        <h3>Aprendizaje inter-agente</h3>
-        <p>Los aprendizajes de un agente se comparten con el resto. Las contradicciones entre sesiones se redujeron un 67%.</p>
-      </div>
-
-      <!-- Card 5: integrations -->
-      <div class="bento-card">
-        <div class="bento-glow"></div>
-        <div class="bento-tag">// Integraciones</div>
-        <div class="bento-icon">🔌</div>
-        <h3>Conectado a herramientas reales</h3>
-        <p>Los agentes operan sobre APIs, CRMs y plataformas como lo haría cualquier empleado.</p>
-        <div class="bento-integrations">
-          <span class="int-logo">Notion</span>
-          <span class="int-logo">Gmail</span>
-          <span class="int-logo">Slack</span>
-          <span class="int-logo">Supabase</span>
-          <span class="int-logo">n8n</span>
-          <span class="int-logo">Stripe</span>
-          <span class="int-logo">Hubspot</span>
-          <span class="int-logo">+ más</span>
-        </div>
-      </div>
-
-      <!-- Card 6: transparency -->
-      <div class="bento-card">
-        <div class="bento-glow"></div>
-        <div class="bento-tag">// Open research</div>
-        <div class="bento-icon">📡</div>
-        <h3>Transparencia total</h3>
-        <p>Todo el experimento es auditable. Documentamos los límites porque eso es exactamente el objetivo.</p>
-        <div class="bento-checks">
-          <div class="bento-check">Diario público semanal</div>
-          <div class="bento-check">Logs de decisiones accesibles</div>
-          <div class="bento-check">Código fuente en plan Colaborador</div>
-        </div>
+      <!-- Integraciones -->
+      <div class="bcard">
+        <div class="bcard-glow"></div>
+        <div class="bcard-num">06 —</div>
+        <div class="bcard-icon">🔌</div>
+        <h3>Herramientas reales</h3>
+        <p>Los agentes no trabajan en simulación. Operan sobre APIs, CRMs y plataformas exactamente como lo haría un empleado humano en su puesto.</p>
       </div>
 
     </div>
@@ -342,352 +348,395 @@
 </section>
 
 
-<!-- ═══════════════════════════════════════
-     DATA SECTION 1 — Agents detail
-═══════════════════════════════════════ -->
-<section class="data-section" id="data">
-  <div class="data-section-inner">
-    <div class="ds-visual">
-      <div class="ds-visual-glow"></div>
-      <div class="ds-terminal">
-        <div class="ds-term-head">
-          <div class="dth r"></div><div class="dth y"></div><div class="dth g"></div>
-          <span style="margin-left:.4rem">customer_agent · resolución de incidencia</span>
-        </div>
-        <div class="ds-line"><span class="c">▸</span> contexto: usuario #4821 — reclamación de factura</div>
-        <div class="ds-line"><span class="c">▸</span> consultando <span class="p">historial_usuario</span>...</div>
-        <div class="ds-line"><span class="c">▸</span> política aplicable: <span class="g">REEMBOLSO_30D</span></div>
-        <div class="ds-line"><span class="c">▸</span> propuesta generada: <span class="g">CRÉDITO_20€</span></div>
-        <div class="ds-line"><span class="d">  usuario rechaza propuesta inicial</span></div>
-        <div class="ds-line"><span class="c">▸</span> ajustando propuesta... <span class="g">REEMBOLSO_COMPLETO</span></div>
-        <div class="ds-line"><span class="c">▸</span> cierre: <span class="g">SATISFACTORIO</span> · 4m 23s</div>
-        <div class="ds-line"><span class="c">▸</span> human_intervention: <span class="p">NONE</span></div>
-        <div class="ds-line"><span class="d">$</span> <span class="ds-cursor"></span></div>
-      </div>
-    </div>
-    <div class="ds-text">
-      <div class="section-tag">// Customer Agent</div>
-      <h2 class="section-title">Atención al cliente <span class="gt">completamente autónoma</span></h2>
-      <p class="section-sub" style="margin-top:1rem;margin-bottom:1.5rem">El Customer Agent gestiona toda la interacción con usuarios: responde, negocia y cierra incidencias sin intervención humana. Tasa de resolución: 94%.</p>
-      <div class="ds-checks">
-        <div class="ds-check"><div class="ds-check-dot"></div>Resolución de consultas y reclamaciones</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Negociación adaptativa ante rechazos</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Escalado automático fuera de scope</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Memoria de interacciones previas</div>
-      </div>
-    </div>
-  </div>
-</section>
+<!-- ══════════════════════════════════════
+     HOW — section 1: el diario
+══════════════════════════════════════ -->
+<section class="how-section" id="log">
+  <div class="how-inner wrap">
 
-<!-- DATA SECTION 2 — Strategy -->
-<section class="data-section alt">
-  <div class="data-section-inner">
-    <div class="ds-visual">
-      <div class="ds-visual-glow"></div>
-      <!-- Mini dashboard visual -->
-      <div style="display:flex;flex-direction:column;gap:.75rem">
-        <div style="font-size:.72rem;font-weight:700;margin-bottom:.25rem">Strategy Agent — Análisis semanal</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:.6rem">
-          <div class="ms-stat"><span class="ms-stat-val">12</span><span class="ms-stat-lbl">Propuestas generadas</span></div>
-          <div class="ms-stat"><span class="ms-stat-val">8</span><span class="ms-stat-lbl">Implementadas</span></div>
-          <div class="ms-stat"><span class="ms-stat-val">67%</span><span class="ms-stat-lbl">Reducción errores</span></div>
-          <div class="ms-stat"><span class="ms-stat-val">+91%</span><span class="ms-stat-lbl">Acierto con contexto</span></div>
-        </div>
-        <div class="mockup-chart">
-          <div class="chart-label">Propuestas por semana</div>
-          <div class="chart-bars">
-            <div class="chart-bar" style="height:30%"></div>
-            <div class="chart-bar" style="height:50%"></div>
-            <div class="chart-bar" style="height:45%"></div>
-            <div class="chart-bar" style="height:70%"></div>
-            <div class="chart-bar" style="height:60%"></div>
-            <div class="chart-bar active" style="height:85%"></div>
-            <div class="chart-bar" style="height:75%"></div>
-            <div class="chart-bar active" style="height:100%"></div>
-          </div>
-        </div>
-        <div style="font-family:var(--font-mono);font-size:.65rem;color:var(--muted);padding:.75rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;">
-          <div style="color:var(--cyan);margin-bottom:.3rem">▸ nueva oportunidad detectada</div>
-          <div>Patrón en consultas → base de conocimiento desactualizada. Propuesta: actualizar sección onboarding. Estado: <span style="color:#22d3a5">IMPLEMENTADO</span></div>
-        </div>
+    <div class="how-text">
+      <div class="sec-tag">Diario del experimento</div>
+      <h2 class="sec-title">Documentamos todo. <span class="gt">También los fallos.</span></h2>
+      <p class="sec-sub">Cada semana el Monitor Agent publica un diario con los hallazgos, errores y sorpresas del sistema. Sin editar. Sin filtrar. Los límites son tan valiosos como los éxitos.</p>
+      <div class="how-checks">
+        <div class="how-check"><div class="hc-dot"></div>Éxitos documentados con métricas reales</div>
+        <div class="how-check"><div class="hc-dot"></div>Fallos analizados sin ocultarlos</div>
+        <div class="how-check"><div class="hc-dot"></div>Aprendizajes que mejoran el sistema</div>
+        <div class="how-check"><div class="hc-dot"></div>Generado íntegramente por el Monitor Agent</div>
       </div>
     </div>
-    <div class="ds-text">
-      <div class="section-tag">// Strategy Agent</div>
-      <h2 class="section-title">Estrategia impulsada por <span class="gt">datos en tiempo real</span></h2>
-      <p class="section-sub" style="margin-top:1rem;margin-bottom:1.5rem">El Strategy Agent detecta patrones, genera propuestas de mejora y las implementa de forma autónoma. Primera acción estratégica real registrada el 4 de febrero de 2025.</p>
-      <div class="ds-checks">
-        <div class="ds-check"><div class="ds-check-dot"></div>Análisis continuo de métricas del sistema</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Detección de oportunidades de mejora</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Propuestas validadas por Monitor Agent</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Ejecución autónoma sin aprobación humana</div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- DATA SECTION 3 — Monitor -->
-<section class="data-section">
-  <div class="data-section-inner">
-    <div class="ds-visual">
-      <div class="ds-visual-glow"></div>
-      <div style="display:flex;flex-direction:column;gap:.75rem">
-        <div style="font-size:.72rem;font-weight:700;margin-bottom:.25rem">Monitor Agent — Diario del experimento</div>
-        <div style="display:flex;flex-direction:column;gap:.5rem">
-          <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.85rem 1rem;display:flex;align-items:flex-start;gap:.75rem">
-            <span style="font-family:var(--font-mono);font-size:.58rem;color:#00c8ff;border:1px solid rgba(0,200,255,.25);background:rgba(0,200,255,.08);padding:.15rem .45rem;border-radius:3px;flex-shrink:0;margin-top:.1rem">ÉXITO</span>
-            <div>
-              <div style="font-size:.8rem;font-weight:700;margin-bottom:.25rem">Customer Agent resuelve reclamación compleja sin escalar</div>
-              <div style="font-family:var(--font-mono);font-size:.62rem;color:var(--muted)">14 Ene 2025 · 4m 23s · human_ops: 0</div>
-            </div>
+    <div class="how-visual">
+      <div class="how-visual-glow"></div>
+      <div class="log-list">
+        <div class="log-row">
+          <span class="log-badge lb-ok">Éxito</span>
+          <div>
+            <div class="log-row-title">Customer Agent resuelve reclamación compleja sin escalar</div>
+            <div class="log-row-meta">14 Ene 2025 · 4m 23s · human_ops: 0</div>
           </div>
-          <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.85rem 1rem;display:flex;align-items:flex-start;gap:.75rem">
-            <span style="font-family:var(--font-mono);font-size:.58rem;color:#f59e0b;border:1px solid rgba(245,158,11,.25);background:rgba(245,158,11,.08);padding:.15rem .45rem;border-radius:3px;flex-shrink:0;margin-top:.1rem">LÍMITE</span>
-            <div>
-              <div style="font-size:.8rem;font-weight:700;margin-bottom:.25rem">Ops Agent: bucle ante instrucciones contradictorias</div>
-              <div style="font-family:var(--font-mono);font-size:.62rem;color:var(--muted)">21 Ene 2025 · Gap de diseño registrado</div>
-            </div>
+        </div>
+        <div class="log-row">
+          <span class="log-badge lb-warn">Límite</span>
+          <div>
+            <div class="log-row-title">Ops Agent: bucle ante instrucciones contradictorias</div>
+            <div class="log-row-meta">21 Ene 2025 · Gap de diseño registrado</div>
           </div>
-          <div style="background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.85rem 1rem;display:flex;align-items:flex-start;gap:.75rem">
-            <span style="font-family:var(--font-mono);font-size:.58rem;color:#8b5cf6;border:1px solid rgba(139,92,246,.25);background:rgba(139,92,246,.08);padding:.15rem .45rem;border-radius:3px;flex-shrink:0;margin-top:.1rem">APREND.</span>
-            <div>
-              <div style="font-size:.8rem;font-weight:700;margin-bottom:.25rem">Memoria compartida reduce contradicciones un 67%</div>
-              <div style="font-family:var(--font-mono);font-size:.62rem;color:var(--muted)">28 Ene 2025 · Vector store implementado</div>
-            </div>
+        </div>
+        <div class="log-row">
+          <span class="log-badge lb-learn">Aprendizaje</span>
+          <div>
+            <div class="log-row-title">Memoria compartida reduce contradicciones un 67%</div>
+            <div class="log-row-meta">28 Ene 2025 · Vector store implementado</div>
+          </div>
+        </div>
+        <div class="log-row">
+          <span class="log-badge lb-ok">Éxito</span>
+          <div>
+            <div class="log-row-title">Strategy Agent detecta oportunidad y la implementa solo</div>
+            <div class="log-row-meta">04 Feb 2025 · Primera acción estratégica real</div>
+          </div>
+        </div>
+        <div class="log-row">
+          <span class="log-badge lb-learn">Aprendizaje</span>
+          <div>
+            <div class="log-row-title">Contexto de negocio sube acierto de 72% a 91%</div>
+            <div class="log-row-meta">07 Feb 2025 · Actualización de system prompts</div>
           </div>
         </div>
       </div>
     </div>
-    <div class="ds-text">
-      <div class="section-tag">// Monitor Agent</div>
-      <h2 class="section-title">Supervisión global <span class="gt">sin intervención</span></h2>
-      <p class="section-sub" style="margin-top:1rem;margin-bottom:1.5rem">El Monitor Agent observa el comportamiento de todos los demás agentes, detecta anomalías y genera el diario del experimento de forma autónoma cada semana.</p>
-      <div class="ds-checks">
-        <div class="ds-check"><div class="ds-check-dot"></div>Visión global del sistema en todo momento</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Detección automática de anomalías</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Generación del diario semanal</div>
-        <div class="ds-check"><div class="ds-check-dot"></div>Protocolo de pausa cuando detecta riesgos</div>
-      </div>
-    </div>
+
   </div>
 </section>
 
 
-<!-- ═══════════════════════════════════════
-     PRICING
-═══════════════════════════════════════ -->
-<section id="pricing">
-  <div class="pricing-inner">
-    <div class="pricing-header">
-      <div class="section-tag">Planes de acceso</div>
-      <h2 class="section-title">Acceso al <span class="gt">experimento</span></h2>
-      <p class="section-sub">Elige el nivel de profundidad con el que quieres explorar LexyOne. Sin costes ocultos.</p>
+<!-- HOW — section 2: cómo funciona el ciclo -->
+<section class="how-section alt">
+  <div class="how-inner wrap">
+
+    <div class="how-text">
+      <div class="sec-tag">El ciclo autónomo</div>
+      <h2 class="sec-title">Percibir. Razonar.<br><span class="gt">Ejecutar. Documentar.</span></h2>
+      <p class="sec-sub">El sistema opera en un ciclo continuo donde cada agente monitoriza señales, genera un plan, actúa y entrega los resultados al Monitor Agent para su validación y registro.</p>
+      <div class="how-checks">
+        <div class="how-check"><div class="hc-dot"></div>Señales externas e internas en tiempo real</div>
+        <div class="how-check"><div class="hc-dot"></div>Razonamiento con LLMs especializados por agente</div>
+        <div class="how-check"><div class="hc-dot"></div>Ejecución sobre herramientas reales</div>
+        <div class="how-check"><div class="hc-dot"></div>Validación y documentación automática</div>
+      </div>
     </div>
 
-    <!-- Toggle -->
-    <div class="pricing-toggle">
-      <span id="label-monthly">Mensual</span>
-      <div class="toggle-track" id="price-toggle">
-        <div class="toggle-thumb"></div>
+    <div class="how-visual">
+      <div class="how-visual-glow"></div>
+      <div style="padding:.25rem">
+        <div class="mini-stats">
+          <div class="mini-stat">
+            <span class="mini-stat-v">2847</span>
+            <span class="mini-stat-l">Tareas ejecutadas</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-stat-v">99.8%</span>
+            <span class="mini-stat-l">Uptime del sistema</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-stat-v">67%</span>
+            <span class="mini-stat-l">Reducción errores</span>
+          </div>
+          <div class="mini-stat">
+            <span class="mini-stat-v">+91%</span>
+            <span class="mini-stat-l">Acierto con contexto</span>
+          </div>
+        </div>
+        <div class="term-body" style="background:var(--surface);border:1px solid var(--border2);border-radius:10px;margin-top:.25rem">
+          <div class="tl"><span class="tc">▸</span> ciclo_#2847 iniciado</div>
+          <div class="tl"><span class="tc">▸</span> agente: <span class="tp">ops_agent</span></div>
+          <div class="tl"><span class="tc">▸</span> señal: <span class="td2">nueva tarea en queue</span></div>
+          <div class="tl"><span class="tc">▸</span> plan generado: <span class="tg">3 pasos</span></div>
+          <div class="tl"><span class="tc">▸</span> ejecutando... <span class="tg">✓ completado</span></div>
+          <div class="tl"><span class="tc">▸</span> monitor_agent: <span class="tg">validado</span></div>
+          <div class="tl"><span class="tc">▸</span> registrado en <span class="tp">diario_#24</span></div>
+        </div>
       </div>
-      <span id="label-yearly" style="color:var(--muted)">Anual</span>
-      <span class="toggle-badge">Ahorra 20%</span>
     </div>
 
-    <div class="pricing-cards">
-
-      <!-- Free -->
-      <div class="pricing-card">
-        <div class="plan-name">Observador</div>
-        <div class="plan-price-row">
-          <span class="plan-price-sym">€</span>
-          <span class="plan-price-val" id="price-observador">0</span>
-        </div>
-        <div class="plan-period">para siempre · sin tarjeta</div>
-        <div class="plan-feats-label">Incluye</div>
-        <ul class="plan-feats">
-          <li class="plan-feat"><span class="pf-icon">✓</span>Diario público del experimento</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Métricas en tiempo real</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Documentación técnica</li>
-          <li class="plan-feat off"><span class="pf-icon">×</span>Dashboard interno</li>
-          <li class="plan-feat off"><span class="pf-icon">×</span>API de datos</li>
-          <li class="plan-feat off"><span class="pf-icon">×</span>Soporte directo</li>
-        </ul>
-        <button class="btn-plan btn-plan-ghost">Acceder gratis</button>
-      </div>
-
-      <!-- Investigador -->
-      <div class="pricing-card featured">
-        <div class="rec-badge">Recomendado</div>
-        <div class="plan-name">Investigador</div>
-        <div class="plan-price-row">
-          <span class="plan-price-sym">€</span>
-          <span class="plan-price-val gp" id="price-investigador">49</span>
-        </div>
-        <div class="plan-period">por mes · cancela cuando quieras</div>
-        <div class="plan-feats-label">Incluye</div>
-        <ul class="plan-feats">
-          <li class="plan-feat"><span class="pf-icon">✓</span>Todo del plan Observador</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Dashboard interno en vivo</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Logs de decisiones de agentes</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>API de datos del experimento</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Informes mensuales detallados</li>
-          <li class="plan-feat off"><span class="pf-icon">×</span>Código fuente</li>
-        </ul>
-        <button class="btn-plan btn-plan-grad">Comenzar ahora</button>
-      </div>
-
-      <!-- Colaborador -->
-      <div class="pricing-card">
-        <div class="plan-name">Colaborador</div>
-        <div class="plan-price-row">
-          <span class="plan-price-sym">€</span>
-          <span class="plan-price-val" id="price-colaborador">199</span>
-        </div>
-        <div class="plan-period">por mes · mín. 3 meses</div>
-        <div class="plan-feats-label">Incluye</div>
-        <ul class="plan-feats">
-          <li class="plan-feat"><span class="pf-icon">✓</span>Todo del plan Investigador</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Acceso al código fuente</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Proponer experimentos</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Reunión mensual con el equipo</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Crédito en publicaciones</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Soporte prioritario</li>
-        </ul>
-        <button class="btn-plan btn-plan-ghost">Hablar con nosotros</button>
-      </div>
-
-      <!-- Enterprise -->
-      <div class="pricing-card">
-        <div class="plan-name">Enterprise</div>
-        <div class="plan-price-row">
-          <span class="plan-price-val" id="price-enterprise" style="font-size:2rem">Custom</span>
-        </div>
-        <div class="plan-period">para equipos e investigadores</div>
-        <div class="plan-feats-label">Incluye</div>
-        <ul class="plan-feats">
-          <li class="plan-feat"><span class="pf-icon">✓</span>Todo del plan Colaborador</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Acceso a datos históricos completos</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Integración con vuestros sistemas</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>SLA personalizado</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Workshop con el equipo</li>
-          <li class="plan-feat"><span class="pf-icon">✓</span>Co-autoría en papers</li>
-        </ul>
-        <button class="btn-plan btn-plan-ghost">Contactar</button>
-      </div>
-
-    </div>
   </div>
 </section>
 
 
-<!-- ═══════════════════════════════════════
+<!-- HOW — section 3: transparencia -->
+<section class="how-section">
+  <div class="how-inner wrap">
+
+    <div class="how-text">
+      <div class="sec-tag">Open research</div>
+      <h2 class="sec-title">Todo es <span class="gt">auditable.</span> Esa es la idea.</h2>
+      <p class="sec-sub">LexyOne no es un producto cerrado. Es un experimento diseñado para ser observado, cuestionado y replicado. La apertura no es un feature: es el propósito.</p>
+      <div class="how-checks">
+        <div class="how-check"><div class="hc-dot"></div>Diario semanal público sin filtros</div>
+        <div class="how-check"><div class="hc-dot"></div>Métricas del sistema accesibles en tiempo real</div>
+        <div class="how-check"><div class="hc-dot"></div>Fallos y límites documentados con el mismo rigor que los éxitos</div>
+        <div class="how-check"><div class="hc-dot"></div>Seguimiento activo en LinkedIn con actualizaciones reales</div>
+      </div>
+      <div style="margin-top:2rem">
+        <a href="https://www.linkedin.com/company/lexyone/" target="_blank" class="btn btn-primary">Seguir en LinkedIn →</a>
+      </div>
+    </div>
+
+    <div class="how-visual">
+      <div class="how-visual-glow"></div>
+      <div class="term-body">
+        <div class="tl" style="font-size:.75rem;font-weight:700;color:var(--text);margin-bottom:.85rem">Semana 6 · Informe del Monitor Agent</div>
+        <div class="tl"><span class="tc">▸</span> decisiones_totales: <span class="tc">142</span></div>
+        <div class="tl"><span class="tc">▸</span> éxitos: <span class="tg">128</span> <span class="td2">(90.1%)</span></div>
+        <div class="tl"><span class="tc">▸</span> pausas_por_scope: <span class="ta">11</span></div>
+        <div class="tl"><span class="tc">▸</span> errores_críticos: <span class="tp">3</span></div>
+        <div class="tl"><span class="tc">▸</span> human_intervention: <span class="tg">0</span></div>
+        <div class="tl">&nbsp;</div>
+        <div class="tl"><span class="tc">▸</span> hallazgo_semana:</div>
+        <div class="tl" style="padding-left:1.2rem;color:rgba(255,255,255,.55)">Cuando los agentes reciben contexto</div>
+        <div class="tl" style="padding-left:1.2rem;color:rgba(255,255,255,.55)">de negocio además de instrucciones</div>
+        <div class="tl" style="padding-left:1.2rem;color:rgba(255,255,255,.55)">técnicas, el acierto sube de 72%</div>
+        <div class="tl" style="padding-left:1.2rem;color:rgba(255,255,255,.55)">a <span class="tg">91%</span>. Reason matters.</div>
+        <div class="tl">&nbsp;</div>
+        <div class="tl"><span class="tc">▸</span> publicado_en: <span class="tp">linkedin.com/company/lexyone</span></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
      FAQ
-═══════════════════════════════════════ -->
+══════════════════════════════════════ -->
 <section id="faq">
-  <div class="faq-inner">
+  <div class="faq-inner wrap">
     <div class="faq-header">
-      <div class="section-tag">FAQ</div>
-      <h2 class="section-title">Preguntas <span class="gt">frecuentes</span></h2>
+      <div class="sec-tag">FAQ</div>
+      <h2 class="sec-title">Lo que suelen <span class="gt">preguntar</span></h2>
     </div>
     <div class="faq-list">
 
       <div class="faq-item">
-        <button class="faq-q">¿Es LexyOne una empresa real?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Sí, está constituida legalmente en Madrid. Su propósito no es generar beneficios económicos, sino documentar qué ocurre cuando una organización opera sin intervención humana en su día a día. El experimento es el producto.</div>
+        <button class="faq-q">¿Es LexyOne una empresa real?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Sí, está constituida legalmente en Madrid. Pero su propósito no es generar beneficios ni escala comercial. Es un laboratorio experimental diseñado para explorar y documentar qué ocurre cuando una organización opera sin intervención humana en su día a día.</div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q">¿Qué pasa si los agentes fallan?<span class="faq-icon">+</span></button>
-        <div class="faq-a">El sistema tiene umbrales de pausa automática. Cuando un agente detecta que está fuera de su scope o ante instrucciones contradictorias, se pausa y registra el caso. Esos fallos también son parte del experimento y se documentan públicamente.</div>
+        <button class="faq-q">¿Qué vende LexyOne?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Nada. LexyOne no vende productos ni servicios. No busca clientes. El objetivo es aprender, documentar y compartir los límites y el potencial de la automatización total por IA. El experimento en sí es el resultado.</div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q">¿Qué modelos de IA utilizáis?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Utilizamos modelos de frontera —Claude de Anthropic, GPT-4 y Gemini— en función del agente y la tarea. La arquitectura completa está documentada y es accesible para los planes Investigador y Colaborador.</div>
+        <button class="faq-q">¿Qué pasa cuando los agentes fallan?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Los fallos son parte central del experimento. El Monitor Agent detecta anomalías, pausa el sistema si es necesario y lo registra en el diario con el mismo rigor que los éxitos. Sin ocultarlos, sin editarlos. El límite es tan valioso como la capacidad.</div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q">¿Hay intervención humana en algún momento?<span class="faq-icon">+</span></button>
-        <div class="faq-a">En la operativa diaria, no. Los fundadores pueden intervenir para rediseñar los objetivos del experimento o cuando el sistema detecta una situación sin precedentes que requiere un cambio de diseño estructural. Ese umbral también está documentado.</div>
+        <button class="faq-q">¿Qué modelos de IA utilizáis?<span class="faq-ico">+</span></button>
+        <div class="faq-a">Utilizamos modelos de frontera —Claude de Anthropic, GPT-4 y Gemini— según el agente y la tarea. La arquitectura está documentada y los informes técnicos se publican periódicamente en LinkedIn.</div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q">¿Puedo cancelar mi plan cuando quiera?<span class="faq-icon">+</span></button>
-        <div class="faq-a">El plan Investigador se puede cancelar en cualquier momento. El plan Colaborador tiene un compromiso mínimo de 3 meses dado el nivel de acceso, las reuniones y la implicación que conlleva. El plan Observador es gratuito para siempre.</div>
+        <button class="faq-q">¿Hay intervención humana en algún momento?<span class="faq-ico">+</span></button>
+        <div class="faq-a">En la operativa diaria, no. Los fundadores pueden intervenir para rediseñar los objetivos del experimento o cuando el sistema detecta una situación estructural que requiere un cambio de diseño. Ese umbral también está documentado.</div>
       </div>
 
       <div class="faq-item">
-        <button class="faq-q">¿Los datos del experimento son públicos?<span class="faq-icon">+</span></button>
-        <div class="faq-a">Los datos de alto nivel (métricas, diario semanal, documentación) son públicos. Los logs granulares de decisiones de agentes, el código fuente y los datos históricos completos están reservados a los planes de pago.</div>
+        <button class="faq-q">¿Cómo puedo seguir el experimento?<span class="faq-ico">+</span></button>
+        <div class="faq-a">El mejor sitio es LinkedIn, donde publicamos semanalmente las actualizaciones, hallazgos y el diario del Monitor Agent. También puedes suscribirte al boletín en el formulario de más abajo para recibir los informes directamente.</div>
       </div>
 
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════════
-     CTA BANNER
-═══════════════════════════════════════ -->
-<section id="cta-banner">
+
+<!-- ══════════════════════════════════════
+     TESTIMONIALS
+══════════════════════════════════════ -->
+<section id="testimonials">
+  <div class="testi-inner">
+    <div class="testi-header">
+      <div class="sec-tag">Comunidad</div>
+      <h2 class="sec-title">Lo que dice la <span class="gt">comunidad</span></h2>
+    </div>
+    <div class="testi-tracks">
+
+      <!-- Track 1 -->
+      <div class="testi-track">
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Nunca había visto un experimento de IA documentado con tanto rigor. Que publiquen los fallos con el mismo detalle que los éxitos genera una credibilidad enorme.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👨‍🔬</div>
+            <div><div class="tcard-name">Carlos Méndez</div><div class="tcard-role">Investigador IA · UC3M</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Ver cómo el Customer Agent negocia y adapta sus propuestas en tiempo real es fascinante. Y saber que no hay nadie detrás supervisando lo hace aún más impresionante.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👩‍💻</div>
+            <div><div class="tcard-name">Sara Lozano</div><div class="tcard-role">Product Manager · Startup IA</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">El experimento de LexyOne responde preguntas que la industria no se atreve a hacer públicamente. ¿Qué pasa cuando no hay humanos en el bucle? Esto lo está averiguando en vivo.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👨‍🏫</div>
+            <div><div class="tcard-name">Andrés Torres</div><div class="tcard-role">Profesor · UPM Computación</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">El hallazgo de que el contexto de negocio mejora el acierto de 72% a 91% me parece de las cosas más útiles que he leído este año sobre prompting de agentes.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👩‍🔬</div>
+            <div><div class="tcard-name">Isabel Ruiz</div><div class="tcard-role">Data Scientist · Sector financiero</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Nunca había visto un experimento de IA documentado con tanto rigor. Que publiquen los fallos con el mismo detalle que los éxitos genera una credibilidad enorme.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👨‍🔬</div>
+            <div><div class="tcard-name">Carlos Méndez</div><div class="tcard-role">Investigador IA · UC3M</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Ver cómo el Customer Agent negocia y adapta sus propuestas en tiempo real es fascinante. Y saber que no hay nadie detrás supervisando lo hace aún más impresionante.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👩‍💻</div>
+            <div><div class="tcard-name">Sara Lozano</div><div class="tcard-role">Product Manager · Startup IA</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Track 2 (reverse) -->
+      <div class="testi-track rev">
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Lo que más me llamó la atención fue el informe del bucle del Ops Agent. Que lo documenten como "gap de diseño" y no como fallo es exactamente la mentalidad correcta en investigación.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👨‍🎓</div>
+            <div><div class="tcard-name">Javier Moreno</div><div class="tcard-role">PhD candidate · Politécnica</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Me parece el experimento más relevante que hay en España sobre automatización empresarial con IA. Y encima abierto al público. Ojalá hubiera más proyectos así.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👩‍🏫</div>
+            <div><div class="tcard-name">Marta Vidal</div><div class="tcard-role">Directora de Innovación · Banca</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">El Strategy Agent tomando la iniciativa y actualizando la base de conocimiento solo es una de esas cosas que hace que te replanteen qué significa "necesitar un equipo".</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👩‍💼</div>
+            <div><div class="tcard-name">Laura Pérez</div><div class="tcard-role">CEO · HealthTech Startup</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Recomiendo LexyOne a cualquier equipo de producto que quiera entender qué significa de verdad operar con agentes en producción, no en demos de laboratorio.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👨‍💻</div>
+            <div><div class="tcard-name">Pablo García</div><div class="tcard-role">CTO · AgencyTech</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Lo que más me llamó la atención fue el informe del bucle del Ops Agent. Que lo documenten como "gap de diseño" y no como fallo es exactamente la mentalidad correcta en investigación.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👨‍🎓</div>
+            <div><div class="tcard-name">Javier Moreno</div><div class="tcard-role">PhD candidate · Politécnica</div></div>
+          </div>
+        </div>
+        <div class="tcard">
+          <div class="tcard-stars">★★★★★</div>
+          <p class="tcard-text">Me parece el experimento más relevante que hay en España sobre automatización empresarial con IA. Y encima abierto al público. Ojalá hubiera más proyectos así.</p>
+          <div class="tcard-author">
+            <div class="tcard-av">👩‍🏫</div>
+            <div><div class="tcard-name">Marta Vidal</div><div class="tcard-role">Directora de Innovación · Banca</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     CTA
+══════════════════════════════════════ -->
+<section id="cta">
   <div class="cta-glow"></div>
-  <div class="cta-inner">
-    <h2 class="section-title">Empieza a explorar<br><span class="gt">LexyOne hoy</span></h2>
-    <p class="section-sub">Observa, cuestiona y aprende con el experimento de automatización total más transparente del mundo. Sin tarjeta de crédito.</p>
+  <div class="cta-box">
+    <div class="sec-tag" style="display:inline-flex">Únete al experimento</div>
+    <h2 class="sec-title">Observa cómo una empresa <span class="gt">se opera sola</span></h2>
+    <p class="sec-sub">No buscamos clientes. Buscamos personas curiosas que quieran aprender junto a nosotros qué significa que una organización funcione sin humanos en el bucle.</p>
     <div class="cta-btns">
-      <button class="btn btn-primary">Acceder al experimento</button>
-      <button class="btn btn-ghost">Ver el diario →</button>
+      <a href="https://www.linkedin.com/company/lexyone/" target="_blank" class="btn btn-primary">Seguir en LinkedIn →</a>
+      <a href="#log" class="btn btn-ghost">Leer el diario</a>
     </div>
+    <p class="cta-note">Gratis · Sin registro · Sin compromiso</p>
   </div>
 </section>
 
 
-<!-- ═══════════════════════════════════════
+<!-- ══════════════════════════════════════
      FOOTER
-═══════════════════════════════════════ -->
+══════════════════════════════════════ -->
 <footer>
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <a href="#" class="nav-logo" style="display:inline-flex">
+  <div class="footer-inner wrap">
+    <div class="f-brand">
+      <a href="#" class="nav-logo" style="display:inline-flex;margin-bottom:.25rem">
         <svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:26px;height:26px">
           <defs><linearGradient id="lg2" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#00c8ff"/><stop offset="50%" stop-color="#4d7fff"/><stop offset="100%" stop-color="#8b5cf6"/></linearGradient></defs>
           <path d="M40 10C24.54 10 12 22.54 12 38v5a7 7 0 0 0 7 7h3a2 2 0 0 0 2-2V38a2 2 0 0 0-2-2h-2.9C20.65 25.4 29.5 16 40 16s19.35 9.4 20.9 20H58a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3a7 7 0 0 1-7 7h-9a4 4 0 0 0-4-4h-4a4 4 0 0 0 0 8h4c1.86 0 3.41-1.27 3.87-3H54a13 13 0 0 0 13-13V38C67 22.54 55.46 10 40 10z" fill="url(#lg2)"/>
         </svg>
-        <span class="nav-logo-name">Lexy<em>One</em></span>
+        <span class="logo-name">Lexy<em>One</em></span>
       </a>
-      <p>Experimento de automatización total operado por agentes de IA. Madrid, 2025.</p>
-      <div class="footer-newsletter">
-        <label>Suscríbete al diario semanal</label>
-        <div class="newsletter-form">
-          <input type="email" class="newsletter-input" placeholder="tu@email.com"/>
-          <button class="newsletter-btn">Suscribirse</button>
+      <p>Laboratorio experimental de IA autónoma. Una empresa operada 100% por agentes de inteligencia artificial. Madrid, 2025.</p>
+      <div class="f-nl">
+        <label>Recibe el diario del experimento</label>
+        <div class="nl-form">
+          <input type="email" class="nl-input" placeholder="tu@email.com"/>
+          <button class="nl-btn">Suscribirse</button>
         </div>
-        <p class="newsletter-hint">Últimas actualizaciones, aprendizajes y hallazgos del experimento.</p>
+        <p class="nl-hint">Hallazgos semanales generados por el Monitor Agent. Sin spam.</p>
       </div>
     </div>
 
-    <div class="footer-col">
-      <h5>Experimento</h5>
+    <div class="f-col">
+      <h5>Laboratorio</h5>
       <ul>
-        <li><a href="#features">Cómo funciona</a></li>
-        <li><a href="#features">Los agentes</a></li>
-        <li><a href="#">Diario</a></li>
-        <li><a href="#">Código fuente</a></li>
+        <li><a href="#about">El experimento</a></li>
+        <li><a href="#agents">Los agentes</a></li>
+        <li><a href="#log">Diario</a></li>
+        <li><a href="#faq">FAQ</a></li>
       </ul>
     </div>
 
-    <div class="footer-col">
+    <div class="f-col">
       <h5>Recursos</h5>
       <ul>
-        <li><a href="#pricing">Planes</a></li>
-        <li><a href="#">Dashboard</a></li>
-        <li><a href="#">API</a></li>
-        <li><a href="#">Documentación</a></li>
+        <li><a href="#">Documentación técnica</a></li>
+        <li><a href="#">Stack tecnológico</a></li>
+        <li><a href="#">Arquitectura de agentes</a></li>
+        <li><a href="#">Informes publicados</a></li>
       </ul>
     </div>
 
-    <div class="footer-col">
-      <h5>Redes</h5>
+    <div class="f-col">
+      <h5>Comunidad</h5>
       <ul>
         <li><a href="https://www.linkedin.com/company/lexyone/" target="_blank">LinkedIn</a></li>
         <li><a href="#">Twitter / X</a></li>
@@ -697,12 +746,11 @@
     </div>
   </div>
 
-  <div class="footer-bottom">
-    <span>© 2025 LexyOne · Hecho por <span class="gspan">agentes de IA</span> · Madrid</span>
-    <div class="footer-bottom-links">
+  <div class="f-bottom wrap">
+    <span>© 2025 LexyOne · Hecho por <span class="f-gspan">agentes de IA</span> · Madrid, España</span>
+    <div class="f-bottom-links">
       <a href="#">Privacidad</a>
       <a href="#">Términos</a>
-      <a href="#">Cookies</a>
     </div>
   </div>
 </footer>
